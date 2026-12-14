@@ -22,3 +22,187 @@ p {
     font-size: 18px;
     line-height: 1.6;
 }
+/* Navbar Design */
+
+nav {
+    background-color: #1e293b;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Skills Design */
+
+#skills {
+    padding: 50px 20px;
+}
+
+.skill {
+    background-color: #1e293b;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 300px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background-color: #075985;
+    transform: scale(1.05);
+}
+
+.skill h3 {
+    color: #38bdf8;
+}
+
+/* Projects Design */
+
+#projects {
+    padding: 50px 20px;
+}
+
+.project {
+    background-color: #1e293b;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 400px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    background-color: #334155;
+}
+
+.project h2 {
+    color: #38bdf8;
+}
+
+.project p {
+    color: #cbd5e1;
+}
+
+/* Home Design */
+
+#home {
+    padding: 80px 20px;
+}
+
+#home img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+}
+
+#home h1 {
+    font-size: 38px;
+    color: #38bdf8;
+}
+
+#home button {
+    background-color: #0284c7;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#home button:hover {
+    background-color: #0369a1;
+}
+
+/* About Design */
+
+#about {
+    background-color: #1e293b;
+    padding: 50px 20px;
+    margin: 30px 15px;
+    border-radius: 15px;
+}
+
+#about h1 {
+    color: #38bdf8;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Contact Design */
+
+#contact {
+    background-color: #1e293b;
+    padding: 40px 20px;
+    margin: 30px 15px;
+    border-radius: 15px;
+}
+
+#contact h1 {
+    color: #38bdf8;
+}
+
+#contact p {
+    font-size: 18px;
+    margin: 15px;
+}
+
+/* Footer Design */
+
+footer {
+    background-color: #020617;
+    padding: 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+footer p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    nav {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    #home h1 {
+        font-size: 27px;
+    }
+
+    #home img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .project {
+        margin: 15px auto;
+    }
+}
+
